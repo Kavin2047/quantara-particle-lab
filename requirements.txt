@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+streamlit>=1.68,<2
+plotly>=6,<7
